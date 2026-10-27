@@ -1,0 +1,20 @@
+Well lets start this sprint off by saying I did not manage my time at all and this ended up being incredibly rushed (I wish I had a good excuse for this). I was planning on making quite the elaborate game for this project where you would only be able to move a certain number of tiles each "turn" and you would have limited turns that when they reached zero you would be thrown into a boss fight of some variety. The idea was that you would use your limited turns visiting the different tiles getting quests from the towns buying items from the markets and fighting through procedurally generated dungeons for permeant upgrades. However this is the final sprint and I still had to finish the game map and hadn't even touched any form of combat mechanics or started on dungeon generation. Well anyway now that I'm done feeling bad for myself (I really need to improve my time management) what did I actually get done well good news I was able to get the map generation done (mostly). The system was there it just needed some bug fixing first of which was a stack overflow I was essentially just trying to do too many things at once and just had to slow down my code a bit by adding in some returns; and removing adjusting some parts that were almost loops so that their functions were a bit more separate. The screenshots of the main functions. This switch ended up becoming the main part of the code that lets the tile distribution system work.
+
+<img width="278" height="343" alt="Screenshot 2026-10-27 232227" src="https://github.com/user-attachments/assets/6a5de622-7882-4336-9c7a-cfebbd1804ea" />
+<img width="277" height="437" alt="Screenshot 2026-10-27 232250" src="https://github.com/user-attachments/assets/6b780b3f-9d0c-4483-adae-f2820d878305" />
+
+<img width="541" height="532" alt="Improved but slower WFC" src="https://github.com/user-attachments/assets/1103ccc3-ab05-4642-aa48-4c13c971a520" />
+<img width="1217" height="532" alt="Doungeons" src="https://github.com/user-attachments/assets/5af7f176-a1e4-4357-84e8-0f87b52a2db0" />
+
+However there is still some glaring issues with this algorithm namely maps being generated that look like the below image.
+
+<img width="260" height="263" alt="Screenshot 2026-10-27 232532" src="https://github.com/user-attachments/assets/53912118-bec2-417b-9952-7b643e4965d6" />
+
+Yeah I don't know why it's doing that but I don't have time to figure it out so I moved on and tried to create the bones of a system that could generate dungeons using a method similar to what Enter the Gungeon does to generate their maps. Essentially they have a massive collection of graphs that give a broad outline of what types of rooms should be adjacent to each other and even controls their layout to an extent well its more that the layouts of specific sections of the map is decided on and then the sections are stitched together and special rooms to unlock characters and things like that are then stitched onto that. So I didn't have the time to do anything nearly that advanced so instead I started to create a system that follows a similar principle of have a map that is generated but the layout is relatively predetermined and the type of the rooms but if its going to be a large room or some other variation is left up to the generation. I would have like to make something more in depth but I barely managed to slap together something that vaguely resembles what I have described.
+
+<img width="481" height="419" alt="Screenshot 2026-10-27 233631" src="https://github.com/user-attachments/assets/c62a94bf-edf7-4371-b544-64bbd0774fcd" />
+
+<img width="361" height="441" alt="Screenshot 2026-10-27 233611" src="https://github.com/user-attachments/assets/2bd5ce48-2ea3-479b-af3d-a4f7448c9ad3" />
+
+<img width="377" height="276" alt="Screenshot 2026-10-27 233648" src="https://github.com/user-attachments/assets/42c70cbf-7646-497a-b507-b1daeac8badd" />
+And that is unfortunately it for this project its nowhere near done but I will have to leave it here at least really enjoyed leaning about procedural generation.
