@@ -1,0 +1,4 @@
+In the first sprint of this project my goal was to get the bones of the core mechanics down in this case that meant the procedural generation of the map that the game takes place on. I knew the basic concept of how a wave function collapse algorithm worked but hadn't properly looked at examples of what the code behind them usually looked like, so I decided that I would try to create a version of the algorithm without doing the research first too see how far I would get. Below is the result:
+<img width="401" height="534" alt="Screenshot 2026-10-27 222032" src="https://github.com/user-attachments/assets/446eea63-b040-4bce-9437-dc61d19230f0" />
+<img width="308" height="279" alt="Screenshot 2026-10-27 222101" src="https://github.com/user-attachments/assets/fdafda9f-8d2c-4706-aa69-dcb32510776d" />
+<img width="305" height="539" alt="Screenshot 2026-10-27 222125" src="https://github.com/user-attachments/assets/3f217216-3f7a-41dd-95b2-13ba2de87e8c" />
